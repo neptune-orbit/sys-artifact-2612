@@ -1,0 +1,862 @@
+{
+  "cesnet_zscore_floors": {
+    "1h_n_bytes_466x4096": {
+      "B": 466,
+      "T": 4096,
+      "N": 65536,
+      "K": 4,
+      "fixed_vs_relative_floor_diff": {
+        "total_queries_BNK": 122159104,
+        "changed_answers_total": 296722,
+        "changed_answers_frac": 0.002429,
+        "changed_answers_per_z_k": [
+          224568,
+          71041,
+          1108,
+          5
+        ]
+      },
+      "per_floor_N65536": {
+        "fixed_1e_6": {
+          "total_runs_Q": 11060,
+          "eq12_analytic_pruning": {
+            "total_queries": 122159104,
+            "pruned_total": 0,
+            "pruned_frac": 0.0,
+            "pruned_per_z_k": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "methods": {
+            "unpruned_oracle_fma": {
+              "compute_ms": 2630.644,
+              "total_ms": 2828.398,
+              "total_runs_Q": 11060
+            },
+            "ZA_rle": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 2557.522,
+                "mad_ms": 9.043,
+                "reps_ms": [
+                  2557.522,
+                  2548.479,
+                  2567.491
+                ],
+                "median_run_stages_ms": {
+                  "prep_ms": 0.001,
+                  "compute_ms": 2556.094,
+                  "output_gpu_pack_ms": 1.224,
+                  "output_d2h_ms": 0.204,
+                  "output_total_ms": 1.428,
+                  "total_ms": 2557.522
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0
+            },
+            "ZE256_rle": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 2345.403,
+                "mad_ms": 6.082,
+                "reps_ms": [
+                  2283.54,
+                  2351.485,
+                  2345.403
+                ],
+                "median_run_stages_ms": {
+                  "prep_ms": 0.172,
+                  "compute_ms": 2343.237,
+                  "output_gpu_pack_ms": 1.841,
+                  "output_d2h_ms": 0.154,
+                  "output_total_ms": 1.994,
+                  "total_ms": 2345.403
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0
+            },
+            "BoxIA_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 2013.195,
+                "mad_ms": 2.117,
+                "reps_ms": [
+                  2011.079,
+                  2013.195,
+                  2025.079
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 46.488,
+                  "refine_ms": 1958.998,
+                  "output_gpu_pack_ms": 7.336,
+                  "output_d2h_ms": 0.373,
+                  "output_total_ms": 7.709,
+                  "total_ms": 2013.195
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  228371,
+                  518967,
+                  982534,
+                  1420768
+                ],
+                "max_leaf_queries": 5683072
+              }
+            },
+            "BoxIA_tp32": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 3882.635,
+                "mad_ms": 46.883,
+                "reps_ms": [
+                  3929.518,
+                  3882.635,
+                  3740.586
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 76.98,
+                  "refine_ms": 3798.099,
+                  "output_gpu_pack_ms": 7.229,
+                  "output_d2h_ms": 0.326,
+                  "output_total_ms": 7.556,
+                  "total_ms": 3882.635
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  228371,
+                  518967,
+                  982534,
+                  1420768
+                ],
+                "max_leaf_queries": 5683072
+              }
+            },
+            "CornerIA_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 352.343,
+                "mad_ms": 0.509,
+                "reps_ms": [
+                  352.343,
+                  348.726,
+                  352.852
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 78.634,
+                  "refine_ms": 272.416,
+                  "output_gpu_pack_ms": 1.138,
+                  "output_d2h_ms": 0.155,
+                  "output_total_ms": 1.293,
+                  "total_ms": 352.343
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  77038,
+                  69956,
+                  50574,
+                  41674
+                ],
+                "max_leaf_queries": 166696
+              }
+            },
+            "ZG_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 311.781,
+                "mad_ms": 3.169,
+                "reps_ms": [
+                  305.484,
+                  311.781,
+                  314.949
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 71.713,
+                  "refine_ms": 238.162,
+                  "output_gpu_pack_ms": 1.76,
+                  "output_d2h_ms": 0.146,
+                  "output_total_ms": 1.906,
+                  "total_ms": 311.781
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  77782,
+                  70211,
+                  50599,
+                  41678
+                ],
+                "max_leaf_queries": 166712
+              }
+            },
+            "ZG_tp32": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 587.934,
+                "mad_ms": 1.043,
+                "reps_ms": [
+                  610.054,
+                  587.934,
+                  586.891
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 100.347,
+                  "refine_ms": 486.269,
+                  "output_gpu_pack_ms": 1.116,
+                  "output_d2h_ms": 0.202,
+                  "output_total_ms": 1.318,
+                  "total_ms": 587.934
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  77782,
+                  70211,
+                  50599,
+                  41678
+                ],
+                "max_leaf_queries": 166712
+              }
+            }
+          }
+        },
+        "relative_0p02_mean_sq": {
+          "total_runs_Q": 11034,
+          "eq12_analytic_pruning": {
+            "total_queries": 122159104,
+            "pruned_total": 51386521,
+            "pruned_frac": 0.420652,
+            "pruned_per_z_k": [
+              7774409,
+              11712736,
+              14735874,
+              17163502
+            ]
+          },
+          "methods": {
+            "unpruned_oracle_fma": {
+              "compute_ms": 2420.282,
+              "total_ms": 2455.402,
+              "total_runs_Q": 11034
+            },
+            "ZA_rle": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 528.548,
+                "mad_ms": 5.097,
+                "reps_ms": [
+                  518.202,
+                  533.645,
+                  528.548
+                ],
+                "median_run_stages_ms": {
+                  "prep_ms": 0.001,
+                  "compute_ms": 527.515,
+                  "output_gpu_pack_ms": 0.895,
+                  "output_d2h_ms": 0.137,
+                  "output_total_ms": 1.032,
+                  "total_ms": 528.548
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0
+            },
+            "ZE256_rle": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 495.724,
+                "mad_ms": 5.361,
+                "reps_ms": [
+                  495.724,
+                  490.362,
+                  519.083
+                ],
+                "median_run_stages_ms": {
+                  "prep_ms": 0.079,
+                  "compute_ms": 494.605,
+                  "output_gpu_pack_ms": 0.893,
+                  "output_d2h_ms": 0.147,
+                  "output_total_ms": 1.04,
+                  "total_ms": 495.724
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0
+            },
+            "BoxIA_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 224.045,
+                "mad_ms": 7.822,
+                "reps_ms": [
+                  231.867,
+                  214.787,
+                  224.045
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 23.401,
+                  "refine_ms": 197.411,
+                  "output_gpu_pack_ms": 2.975,
+                  "output_d2h_ms": 0.259,
+                  "output_total_ms": 3.234,
+                  "total_ms": 224.045
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  80660,
+                  133186,
+                  160538,
+                  151544
+                ],
+                "max_leaf_queries": 606176
+              }
+            },
+            "BoxIA_tp32": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 797.821,
+                "mad_ms": 20.719,
+                "reps_ms": [
+                  742.708,
+                  797.821,
+                  818.541
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 52.901,
+                  "refine_ms": 742.292,
+                  "output_gpu_pack_ms": 2.439,
+                  "output_d2h_ms": 0.188,
+                  "output_total_ms": 2.627,
+                  "total_ms": 797.821
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  80660,
+                  133186,
+                  160538,
+                  151544
+                ],
+                "max_leaf_queries": 606176
+              }
+            },
+            "CornerIA_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 201.889,
+                "mad_ms": 9.8,
+                "reps_ms": [
+                  201.889,
+                  190.879,
+                  211.689
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 45.538,
+                  "refine_ms": 154.944,
+                  "output_gpu_pack_ms": 1.251,
+                  "output_d2h_ms": 0.156,
+                  "output_total_ms": 1.407,
+                  "total_ms": 201.889
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  38911,
+                  45931,
+                  47658,
+                  41105
+                ],
+                "max_leaf_queries": 164420
+              }
+            },
+            "ZG_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 172.206,
+                "mad_ms": 1.48,
+                "reps_ms": [
+                  172.206,
+                  173.686,
+                  165.667
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 34.692,
+                  "refine_ms": 136.122,
+                  "output_gpu_pack_ms": 1.245,
+                  "output_d2h_ms": 0.147,
+                  "output_total_ms": 1.392,
+                  "total_ms": 172.206
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  39139,
+                  45998,
+                  47674,
+                  41109
+                ],
+                "max_leaf_queries": 164436
+              }
+            },
+            "ZG_tp32": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 407.584,
+                "mad_ms": 7.065,
+                "reps_ms": [
+                  399.231,
+                  414.649,
+                  407.584
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 79.643,
+                  "refine_ms": 326.561,
+                  "output_gpu_pack_ms": 1.252,
+                  "output_d2h_ms": 0.129,
+                  "output_total_ms": 1.38,
+                  "total_ms": 407.584
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 466,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  39139,
+                  45998,
+                  47674,
+                  41109
+                ],
+                "max_leaf_queries": 164436
+              }
+            }
+          }
+        }
+      },
+      "N_sweep": [
+        {
+          "N": 64
+        },
+        {
+          "N": 256
+        },
+        {
+          "N": 1024
+        },
+        {
+          "N": 4096
+        },
+        {
+          "N": 16384
+        },
+        {
+          "N": 65536,
+          "total_runs_Q": 11060
+        }
+      ]
+    },
+    "10m_n_bytes_460x4096": {
+      "B": 460,
+      "T": 4096,
+      "N": 65536,
+      "K": 4,
+      "per_floor_N65536": {
+        "fixed_1e_6": {
+          "total_runs_Q": 11188,
+          "eq12_analytic_pruning": {
+            "total_queries": 120586240,
+            "pruned_total": 0,
+            "pruned_frac": 0.0,
+            "pruned_per_z_k": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "methods": {
+            "unpruned_oracle_fma": {
+              "compute_ms": 2418.882,
+              "total_ms": 2420.116,
+              "total_runs_Q": 11188
+            },
+            "ZA_rle": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 2350.429,
+                "mad_ms": 16.323,
+                "reps_ms": [
+                  2366.752,
+                  2306.368,
+                  2350.429
+                ],
+                "median_run_stages_ms": {
+                  "prep_ms": 0.001,
+                  "compute_ms": 2348.64,
+                  "output_gpu_pack_ms": 1.575,
+                  "output_d2h_ms": 0.213,
+                  "output_total_ms": 1.788,
+                  "total_ms": 2350.429
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0
+            },
+            "ZE256_rle": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 2231.827,
+                "mad_ms": 2.418,
+                "reps_ms": [
+                  2231.827,
+                  2234.99,
+                  2229.409
+                ],
+                "median_run_stages_ms": {
+                  "prep_ms": 0.072,
+                  "compute_ms": 2229.899,
+                  "output_gpu_pack_ms": 1.677,
+                  "output_d2h_ms": 0.179,
+                  "output_total_ms": 1.856,
+                  "total_ms": 2231.827
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0
+            },
+            "BoxIA_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 1817.58,
+                "mad_ms": 8.552,
+                "reps_ms": [
+                  1826.131,
+                  1817.58,
+                  1783.936
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 43.505,
+                  "refine_ms": 1765.902,
+                  "output_gpu_pack_ms": 7.935,
+                  "output_d2h_ms": 0.238,
+                  "output_total_ms": 8.173,
+                  "total_ms": 1817.58
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 460,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  194521,
+                  432683,
+                  822403,
+                  1059284
+                ],
+                "max_leaf_queries": 4237136
+              }
+            },
+            "BoxIA_tp32": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 3349.987,
+                "mad_ms": 0.91,
+                "reps_ms": [
+                  3329.473,
+                  3349.987,
+                  3350.897
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 82.4,
+                  "refine_ms": 3259.653,
+                  "output_gpu_pack_ms": 7.716,
+                  "output_d2h_ms": 0.218,
+                  "output_total_ms": 7.933,
+                  "total_ms": 3349.987
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 460,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  194521,
+                  432683,
+                  822403,
+                  1059284
+                ],
+                "max_leaf_queries": 4237136
+              }
+            },
+            "CornerIA_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 337.492,
+                "mad_ms": 2.049,
+                "reps_ms": [
+                  335.443,
+                  337.492,
+                  340.752
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 85.503,
+                  "refine_ms": 250.535,
+                  "output_gpu_pack_ms": 1.303,
+                  "output_d2h_ms": 0.15,
+                  "output_total_ms": 1.453,
+                  "total_ms": 337.492
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 460,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  60861,
+                  50292,
+                  36640,
+                  28959
+                ],
+                "max_leaf_queries": 115836
+              }
+            },
+            "ZG_serial": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 300.698,
+                "mad_ms": 3.449,
+                "reps_ms": [
+                  304.146,
+                  300.698,
+                  278.822
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 78.815,
+                  "refine_ms": 220.322,
+                  "output_gpu_pack_ms": 1.391,
+                  "output_d2h_ms": 0.169,
+                  "output_total_ms": 1.56,
+                  "total_ms": 300.698
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 460,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  61566,
+                  50489,
+                  36654,
+                  28960
+                ],
+                "max_leaf_queries": 115840
+              }
+            },
+            "ZG_tp32": {
+              "timing": {
+                "n_reps": 3,
+                "median_ms": 513.124,
+                "mad_ms": 3.868,
+                "reps_ms": [
+                  507.938,
+                  516.992,
+                  513.124
+                ],
+                "median_run_stages_ms": {
+                  "bound_ms": 101.431,
+                  "refine_ms": 410.221,
+                  "output_gpu_pack_ms": 1.322,
+                  "output_d2h_ms": 0.151,
+                  "output_total_ms": 1.472,
+                  "total_ms": 513.124
+                }
+              },
+              "diffs_vs_unpruned_oracle": 0,
+              "pruning_anatomy": {
+                "B": 460,
+                "G": 65536,
+                "bin_stride": 256,
+                "num_coarse_bins_per_stream": 256,
+                "splits": [
+                  4,
+                  4,
+                  4
+                ],
+                "leaf_width": 4,
+                "level_unresolved_counts": [
+                  61566,
+                  50489,
+                  36654,
+                  28960
+                ],
+                "max_leaf_queries": 115840
+              }
+            }
+          }
+        }
+      },
+      "N_sweep": [
+        {
+          "N": 64
+        },
+        {
+          "N": 256
+        },
+        {
+          "N": 1024
+        },
+        {
+          "N": 4096
+        },
+        {
+          "N": 16384
+        },
+        {
+          "N": 65536,
+          "total_runs_Q": 11188
+        }
+      ]
+    }
+  }
+}

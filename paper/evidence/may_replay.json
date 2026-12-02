@@ -1,0 +1,588 @@
+{
+  "query": "Return all finite-grid gain ranges whose first alert has a published hourly label in the supplied local-date window.",
+  "source": {
+    "dataset": "CESNET-TimeSeries26, all-protocol institutional hourly n_bytes",
+    "record": "https://zenodo.org/records/21945629",
+    "archive": "institutions.tar.gz",
+    "archive_size_bytes": 1728712870,
+    "official_md5": "cf06f8036df9b5b9652cbab7c148f2c5",
+    "episode_dates": "https://arxiv.org/abs/2610.14799",
+    "timezone": "Europe/Prague",
+    "source_institutions": 285
+  },
+  "setup": {
+    "sample_seed_hours": 64,
+    "active_hours_before_event": 168,
+    "multipliers": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "variance_floor": 1e-06,
+    "gain_count": 65536,
+    "coarse_indices": "rounded linspace(0,65535,N), inclusive endpoints",
+    "coverage": "Every hourly record and its six ten-minute institution records exist throughout the replay, with no imputation.",
+    "primary": "[2024-05-21, 2024-06-04) in Prague local time",
+    "including_last_date": "[2024-05-21, 2024-06-05)"
+  },
+  "windows": {
+    "end_exclusive": {
+      "B": 203,
+      "queries_by_institution_and_threshold": 812,
+      "counts": {
+        "1024": {
+          "fine_nonempty": 474,
+          "coarse_nonempty": 451,
+          "empty_on_coarse": 23,
+          "wholly_missed_runs": 23
+        }
+      },
+      "coarse_empty_examples_1024": [
+        {
+          "institution": 12,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48267,
+              48295
+            ]
+          ],
+          "in_window_fine_gains": 28
+        },
+        {
+          "institution": 13,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48372,
+              48393
+            ]
+          ],
+          "in_window_fine_gains": 21
+        },
+        {
+          "institution": 63,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48440,
+              48453
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 73,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48445,
+              48460
+            ]
+          ],
+          "in_window_fine_gains": 15
+        },
+        {
+          "institution": 100,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48458
+            ]
+          ],
+          "in_window_fine_gains": 25
+        },
+        {
+          "institution": 100,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39794,
+              39832
+            ]
+          ],
+          "in_window_fine_gains": 38
+        },
+        {
+          "institution": 107,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48439,
+              48462
+            ]
+          ],
+          "in_window_fine_gains": 23
+        },
+        {
+          "institution": 145,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48460
+            ]
+          ],
+          "in_window_fine_gains": 27
+        },
+        {
+          "institution": 148,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48443,
+              48462
+            ]
+          ],
+          "in_window_fine_gains": 19
+        },
+        {
+          "institution": 148,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39853,
+              39878
+            ]
+          ],
+          "in_window_fine_gains": 25
+        },
+        {
+          "institution": 150,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48446
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 167,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              47997,
+              48003
+            ]
+          ],
+          "in_window_fine_gains": 6
+        },
+        {
+          "institution": 170,
+          "kappa": 4,
+          "gain_index_runs": [
+            [
+              32847,
+              32857
+            ]
+          ],
+          "in_window_fine_gains": 10
+        },
+        {
+          "institution": 189,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48464,
+              48465
+            ]
+          ],
+          "in_window_fine_gains": 1
+        },
+        {
+          "institution": 197,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48462,
+              48464
+            ]
+          ],
+          "in_window_fine_gains": 2
+        },
+        {
+          "institution": 216,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48445,
+              48458
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 224,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39300,
+              39308
+            ]
+          ],
+          "in_window_fine_gains": 8
+        },
+        {
+          "institution": 226,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48446,
+              48459
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 226,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39858,
+              39886
+            ]
+          ],
+          "in_window_fine_gains": 28
+        },
+        {
+          "institution": 236,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48463,
+              48465
+            ]
+          ],
+          "in_window_fine_gains": 2
+        },
+        {
+          "institution": 245,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48460
+            ]
+          ],
+          "in_window_fine_gains": 27
+        },
+        {
+          "institution": 246,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48286,
+              48295
+            ]
+          ],
+          "in_window_fine_gains": 9
+        },
+        {
+          "institution": 249,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39860,
+              39900
+            ]
+          ],
+          "in_window_fine_gains": 40
+        }
+      ]
+    },
+    "end_inclusive": {
+      "B": 200,
+      "queries_by_institution_and_threshold": 800,
+      "counts": {
+        "1024": {
+          "fine_nonempty": 496,
+          "coarse_nonempty": 473,
+          "empty_on_coarse": 23,
+          "wholly_missed_runs": 23
+        }
+      },
+      "coarse_empty_examples_1024": [
+        {
+          "institution": 12,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48267,
+              48295
+            ]
+          ],
+          "in_window_fine_gains": 28
+        },
+        {
+          "institution": 13,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48372,
+              48393
+            ]
+          ],
+          "in_window_fine_gains": 21
+        },
+        {
+          "institution": 63,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48440,
+              48453
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 73,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48445,
+              48460
+            ]
+          ],
+          "in_window_fine_gains": 15
+        },
+        {
+          "institution": 100,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48458
+            ]
+          ],
+          "in_window_fine_gains": 25
+        },
+        {
+          "institution": 100,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39794,
+              39832
+            ]
+          ],
+          "in_window_fine_gains": 38
+        },
+        {
+          "institution": 107,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48439,
+              48462
+            ]
+          ],
+          "in_window_fine_gains": 23
+        },
+        {
+          "institution": 145,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48460
+            ]
+          ],
+          "in_window_fine_gains": 27
+        },
+        {
+          "institution": 148,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48443,
+              48462
+            ]
+          ],
+          "in_window_fine_gains": 19
+        },
+        {
+          "institution": 148,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39853,
+              39878
+            ]
+          ],
+          "in_window_fine_gains": 25
+        },
+        {
+          "institution": 150,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48446
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 167,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              47997,
+              48003
+            ]
+          ],
+          "in_window_fine_gains": 6
+        },
+        {
+          "institution": 170,
+          "kappa": 4,
+          "gain_index_runs": [
+            [
+              32847,
+              32857
+            ]
+          ],
+          "in_window_fine_gains": 10
+        },
+        {
+          "institution": 189,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48464,
+              48465
+            ]
+          ],
+          "in_window_fine_gains": 1
+        },
+        {
+          "institution": 197,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48462,
+              48464
+            ]
+          ],
+          "in_window_fine_gains": 2
+        },
+        {
+          "institution": 216,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48445,
+              48458
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 224,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39300,
+              39308
+            ]
+          ],
+          "in_window_fine_gains": 8
+        },
+        {
+          "institution": 226,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48446,
+              48459
+            ]
+          ],
+          "in_window_fine_gains": 13
+        },
+        {
+          "institution": 226,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39858,
+              39886
+            ]
+          ],
+          "in_window_fine_gains": 28
+        },
+        {
+          "institution": 236,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48463,
+              48465
+            ]
+          ],
+          "in_window_fine_gains": 2
+        },
+        {
+          "institution": 245,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48433,
+              48460
+            ]
+          ],
+          "in_window_fine_gains": 27
+        },
+        {
+          "institution": 246,
+          "kappa": 2,
+          "gain_index_runs": [
+            [
+              48286,
+              48295
+            ]
+          ],
+          "in_window_fine_gains": 9
+        },
+        {
+          "institution": 249,
+          "kappa": 3,
+          "gain_index_runs": [
+            [
+              39860,
+              39900
+            ]
+          ],
+          "in_window_fine_gains": 40
+        }
+      ]
+    }
+  },
+  "reference_check": {
+    "native_reference_vs_shared_complete_runs_and_offsets_differences": 0,
+    "direct_1024_vs_sampled_fine_reference_differences": 0
+  },
+  "example": {
+    "anonymous_institution": 12,
+    "kappa": 2,
+    "first_frame": 309,
+    "local_first_alert": "2024-05-24T05:00:00+02:00",
+    "grid_interval": [
+      48267,
+      48295
+    ],
+    "adjacent_coarse_indices": [
+      48238,
+      48302
+    ],
+    "adjacent_coarse_first_frames": [
+      199,
+      568
+    ],
+    "no_hit_primary": 568
+  }
+}

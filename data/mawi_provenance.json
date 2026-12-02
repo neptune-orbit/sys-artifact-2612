@@ -1,0 +1,35 @@
+{
+  "primary_network_trace": {
+    "dataset": "WIDE MAWI Working Group Traffic Archive — Samplepoint-F (Monitoring Port Aggregate: 1G Transit + 10G BBIX)",
+    "date_utc_jst": "2025-04-09 14:00:00–14:15:00 JST",
+    "archive_stem": "202504091400",
+    "url": "https://mawi.wide.ad.jp/mawi/samplepoint-F/2025/202504091400.pcap.gz",
+    "summary_html_url": "https://mawi.wide.ad.jp/mawi/samplepoint-F/2025/202504091400.html",
+    "pcap_gz_bytes": 6943629070,
+    "pcap_gz_sha256": "a0a772e63844f9eb64ac1deea3b177be3a53f1fcb34c7debe3cb1feeb1636188",
+    "snaplen_bytes": 96,
+    "wire_length_field": "pcap_pkthdr.orig_len (4th 32-bit field; never incl_len/CapLen)",
+    "total_packets": 233833324,
+    "total_wire_bytes": 266408682866,
+    "total_incl_bytes_caplen": 13850461812,
+    "official_html_exact_match": true,
+    "duration_s": 900.02184,
+    "mean_gbps": 2.36802,
+    "bin_width_ms": 100,
+    "num_bins_T": 9000,
+    "ipv4_packets": 204085890,
+    "ipv6_packets": 29336013,
+    "other_l3_packets": 411421,
+    "all_traffic_npz": "data/mawi_100ms.npz",
+    "all_traffic_f64_sha256": "647ceb9f73cb5d1b55a79e84e20b813f968416627b55185a906f7bddd29e175f",
+    "capture_limitations": "Per WIDE MAWI FAQ, mirror-port capture combines one 1 Gbps transit link and one 10 Gbps BBIX peering link, may drop packets under burst congestion, and records sub-millisecond PCAP timestamps subject to congestion jitter."
+  },
+  "gpu_power_trace": {
+    "file": "data/power_long_100ms.npy",
+    "num_bins_T": 11912,
+    "mean_watts": 471.89,
+    "max_watts": 557.85,
+    "f64_sha256": "e355346412a6195763b822e66dce7046e18adb2d7912f1801c34516e39a34e1e",
+    "collection_semantics": "Continuous nvmlDeviceGetPowerUsage() polling (~75 ms cadence, 1-second sliding-window average power on Ampere/Blackwell), zero-order-hold (ZOH) resampled onto 100 ms bins."
+  }
+}

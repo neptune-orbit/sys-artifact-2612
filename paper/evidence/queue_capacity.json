@@ -1,0 +1,165 @@
+{
+  "B": 466,
+  "T": 4096,
+  "G": 65536,
+  "K": 4,
+  "tiles": 64,
+  "fanout": 4,
+  "leaf_width": 64,
+  "thresholds_hex": [
+    "0x0.0p+0",
+    "0x1.0000000000000p-60",
+    "0x1.0000000000000p-59",
+    "0x1.0000000000000p-58"
+  ],
+  "input": "4095 zeros then one in every stream",
+  "initial_node_capacity": 1048576,
+  "default_node_capacity_at_B": 1908736,
+  "observed_allocated_node_capacity": 2097152,
+  "new_node_bytes": 134217728,
+  "initial_segment_capacity": 16777216,
+  "actual_unresolved": [
+    119296,
+    477184,
+    1908736
+  ],
+  "returned_runs": 1864,
+  "offsets": 1865,
+  "first_hit": 4095,
+  "native_expectation_differences": 0,
+  "query_instances_at_leaves": 122159104,
+  "allocation": {
+    "peak_live_bytes": 1620947968,
+    "peak_pool_bytes": 1688057856,
+    "large_allocations": [
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 85830656,
+        "reserved_bytes": 85833728,
+        "location": [
+          "run_shared",
+          279
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 152939520,
+        "reserved_bytes": 152942592,
+        "location": [
+          "run_shared",
+          280
+        ]
+      },
+      {
+        "requested_bytes": 402653184,
+        "live_bytes": 555593728,
+        "reserved_bytes": 555595776,
+        "location": [
+          "run_shared",
+          283
+        ]
+      },
+      {
+        "requested_bytes": 125829120,
+        "live_bytes": 681423360,
+        "reserved_bytes": 681424896,
+        "location": [
+          "run_shared",
+          346
+        ]
+      },
+      {
+        "requested_bytes": 134217728,
+        "live_bytes": 815641088,
+        "reserved_bytes": 815642624,
+        "location": [
+          "run_shared",
+          361
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 882750464,
+        "reserved_bytes": 882751488,
+        "location": [
+          "run_shared",
+          485
+        ]
+      },
+      {
+        "requested_bytes": 805306368,
+        "live_bytes": 1620947968,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "_ensure_seg_cap",
+          318
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 1285403648,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "run_shared",
+          485
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 1285403648,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "run_shared",
+          485
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 1285403648,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "run_shared",
+          485
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 1285403648,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "run_shared",
+          485
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 1285403648,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "run_shared",
+          485
+        ]
+      },
+      {
+        "requested_bytes": 67108864,
+        "live_bytes": 1285403648,
+        "reserved_bytes": 1688057856,
+        "location": [
+          "run_shared",
+          485
+        ]
+      }
+    ]
+  },
+  "single_host_ms": 8726.781900040805,
+  "device_events_ms": {
+    "prep_ms": 0.0,
+    "bound_ms": 0.8436160087585449,
+    "refine_ms": 2697.6220703125,
+    "output_gpu_pack_ms": 1.5593279600143433,
+    "output_d2h_ms": 0.12252800166606903,
+    "output_total_ms": 1.6818560361862183,
+    "total_ms": 2700.1474609375
+  },
+  "timing_use": "Single diagnostic with allocator observation. Not a comparative latency estimate."
+}

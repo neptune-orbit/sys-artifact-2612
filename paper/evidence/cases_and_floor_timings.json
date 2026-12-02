@@ -1,0 +1,194 @@
+{
+  "figure1": {
+    "subnet": "85",
+    "quantile": 0.9,
+    "grid_size": 65536,
+    "coarse_grid_size": 1024,
+    "coarse_indices": [
+      40038,
+      40103
+    ],
+    "coarse_gains": [
+      0.10088941803971971,
+      0.1014233796580057
+    ],
+    "coarse_frames": [
+      4096,
+      1156
+    ],
+    "no_alert": 4096,
+    "runs_in_gap_inclusive_indices": [
+      [
+        40038,
+        40038,
+        4096
+      ],
+      [
+        40039,
+        40060,
+        1970
+      ],
+      [
+        40061,
+        40103,
+        1156
+      ]
+    ],
+    "missed_run_half_open": [
+      40039,
+      40061
+    ],
+    "missed_gain_endpoints": [
+      0.10089761150435575,
+      0.10106982805475569
+    ],
+    "missed_points": 22,
+    "missed_hour": 1970,
+    "hours_later_than_finite_neighbor": 814,
+    "one_finite_neighbor_cases": 36,
+    "median_hours": 1.0,
+    "p90_hours": 732.0,
+    "maximum_hours": 2836,
+    "subnet_30_coarse_indices_within_early_run": [
+      1089,
+      1153,
+      1217,
+      1281,
+      1345,
+      1409,
+      1473,
+      1537
+    ]
+  },
+  "table5": {
+    "input_words": [
+      "3fe03e3c1c444617",
+      "3fe337809e4c0569",
+      "3fe15a24918a9e6f",
+      "3fd7a34e165c0c2c",
+      "3fd53862ab3805c1"
+    ],
+    "gain_words": [
+      "3fc2c611d7cb5b61",
+      "3fc2c611d7cb5b62",
+      "3fc2c611d7cb5b63"
+    ],
+    "threshold_word": "3fcf9ce16b411014",
+    "first_frames": [
+      5,
+      4,
+      5
+    ]
+  },
+  "table7": {
+    "hourly_fixed": {
+      "source": "zscore_subnets.json",
+      "dataset": "1h_n_bytes_466x4096",
+      "floor": "fixed_1e_6",
+      "ms": {
+        "Unpruned FMA": 2828.398,
+        "ZA": 2557.522,
+        "ZE256": 2345.403,
+        "BoxIA-Ser": 2013.195,
+        "BoxIA-TP32": 3882.635,
+        "CornerIA-Ser": 352.343,
+        "ZG-Ser": 311.781,
+        "ZG-TP32": 587.934
+      },
+      "ZA_over_ZG_serial": 8.20294373294075,
+      "excluded": {
+        "total_queries": 122159104,
+        "pruned_total": 0,
+        "pruned_frac": 0.0,
+        "pruned_per_z_k": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "hourly_relative": {
+      "source": "zscore_subnets.json",
+      "dataset": "1h_n_bytes_466x4096",
+      "floor": "relative_0p02_mean_sq",
+      "ms": {
+        "Unpruned FMA": 2455.402,
+        "ZA": 528.548,
+        "ZE256": 495.724,
+        "BoxIA-Ser": 224.045,
+        "BoxIA-TP32": 797.821,
+        "CornerIA-Ser": 201.889,
+        "ZG-Ser": 172.206,
+        "ZG-TP32": 407.584
+      },
+      "ZA_over_ZG_serial": 3.0692774932348468,
+      "excluded": {
+        "total_queries": 122159104,
+        "pruned_total": 51386521,
+        "pruned_frac": 0.420652,
+        "pruned_per_z_k": [
+          7774409,
+          11712736,
+          14735874,
+          17163502
+        ]
+      }
+    },
+    "ten_min_fixed": {
+      "source": "zscore_subnets.json",
+      "dataset": "10m_n_bytes_460x4096",
+      "floor": "fixed_1e_6",
+      "ms": {
+        "Unpruned FMA": 2420.116,
+        "ZA": 2350.429,
+        "ZE256": 2231.827,
+        "BoxIA-Ser": 1817.58,
+        "BoxIA-TP32": 3349.987,
+        "CornerIA-Ser": 337.492,
+        "ZG-Ser": 300.698,
+        "ZG-TP32": 513.124
+      },
+      "ZA_over_ZG_serial": 7.816576764727402,
+      "excluded": {
+        "total_queries": 120586240,
+        "pruned_total": 0,
+        "pruned_frac": 0.0,
+        "pruned_per_z_k": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "mawi": {
+      "source": "zscore_single_stream.json",
+      "gains": 16777216,
+      "ms": {
+        "Unpruned FMA": null,
+        "ZA": 2149.795,
+        "ZE256": 2139.91,
+        "BoxIA-Ser": 71.959,
+        "BoxIA-TP32": 76.6,
+        "CornerIA-Ser": 94.371,
+        "ZG-Ser": 81.413,
+        "ZG-TP32": 37.794
+      }
+    },
+    "power": {
+      "source": "zscore_single_stream.json",
+      "gains": 16777216,
+      "ms": {
+        "Unpruned FMA": null,
+        "ZA": 1625.042,
+        "ZE256": 1733.526,
+        "BoxIA-Ser": 258.464,
+        "BoxIA-TP32": 296.668,
+        "CornerIA-Ser": 123.299,
+        "ZG-Ser": 105.042,
+        "ZG-TP32": 52.843
+      }
+    }
+  }
+}

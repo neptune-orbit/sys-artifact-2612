@@ -1,0 +1,60 @@
+{
+  "cpu_n65536": {
+    "data": {
+      "B": 466,
+      "T": 4096,
+      "K": 4,
+      "N": 65536,
+      "CPU_A_ms": 3300.231,
+      "CPU_C_fw4_ms": 38.354,
+      "diffs": 0
+    },
+    "formal_A_runs_from_driver": 1,
+    "warmups": 1,
+    "threshold_BN": 15000000,
+    "output_slots_per_subnet": 16384,
+    "offsets_per_subnet": 5
+  },
+  "subnet_30_zscore_example": {
+    "subnet_id": "30",
+    "b_idx": 196,
+    "k": 3,
+    "z_threshold": 5.0,
+    "coarse_tile": 1,
+    "coarse_grid_lo": 1024,
+    "coarse_grid_hi_excl": 2048,
+    "coarse_g_lo": 0.0042449747984059,
+    "coarse_g_hi": 0.004613071626009909,
+    "coarse_endpoint_frame_L": 3452,
+    "coarse_endpoint_frame_R": 3452,
+    "num_wrong_interior_grid_points": 510,
+    "min_interior_frame": 909,
+    "max_interior_frame": 3452,
+    "true_interior_rle_slices": [
+      {
+        "grid_lo": 1024,
+        "grid_hi_excl": 1077,
+        "g_lo": 0.0042449747984059,
+        "g_hi_incl": 0.004262938676505232,
+        "true_first_crossing_frame": 3452,
+        "is_no_crossing": false
+      },
+      {
+        "grid_lo": 1077,
+        "grid_hi_excl": 1587,
+        "g_lo": 0.004263284879684616,
+        "g_hi_incl": 0.004443202315909563,
+        "true_first_crossing_frame": 909,
+        "is_no_crossing": false
+      },
+      {
+        "grid_lo": 1587,
+        "grid_hi_excl": 2048,
+        "g_lo": 0.004443563158718982,
+        "g_hi_incl": 0.004612697018140925,
+        "true_first_crossing_frame": 3452,
+        "is_no_crossing": false
+      }
+    ]
+  }
+}

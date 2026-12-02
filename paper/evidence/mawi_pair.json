@@ -1,0 +1,621 @@
+{
+  "source": "MAWI wire-byte rate at 100 ms",
+  "T": 9000,
+  "G": 16777216,
+  "K": 4,
+  "bins": 16384,
+  "stride": 1024,
+  "splits": [
+    8,
+    8
+  ],
+  "leaf_width": 16,
+  "sample_seed_frames": 64,
+  "thresholds": [
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "variance_floor": 35046926531250.504,
+  "trace_max": 637365540.0,
+  "grid_sha256": "d9444208834af1074341f20ca8d498af517bd789240f23e0689fceb9de281be9",
+  "trace_sha256": "647ceb9f73cb5d1b55a79e84e20b813f968416627b55185a906f7bddd29e175f",
+  "reference": "unpruned sequential binary64 FMA",
+  "reference_runs": [
+    [
+      0,
+      8541620,
+      241
+    ],
+    [
+      8541620,
+      12155039,
+      391
+    ],
+    [
+      12155039,
+      12165743,
+      1033
+    ],
+    [
+      12165743,
+      12193869,
+      7387
+    ],
+    [
+      12193869,
+      12267128,
+      26851
+    ],
+    [
+      12267128,
+      16777216,
+      27000
+    ],
+    [
+      0,
+      9213383,
+      391
+    ],
+    [
+      9213383,
+      9700435,
+      14671
+    ],
+    [
+      9700435,
+      16777216,
+      27000
+    ],
+    [
+      0,
+      3749389,
+      1033
+    ],
+    [
+      3749389,
+      7183275,
+      14671
+    ],
+    [
+      7183275,
+      16777216,
+      27000
+    ],
+    [
+      0,
+      518868,
+      1033
+    ],
+    [
+      518868,
+      4183661,
+      14962
+    ],
+    [
+      4183661,
+      16777216,
+      27000
+    ]
+  ],
+  "reference_offsets": [
+    0,
+    6,
+    9,
+    12,
+    15
+  ],
+  "methods": {
+    "selected": "two sign-selected bounds per moment, serial",
+    "midpoint": "center and radii, TP32"
+  },
+  "timing": "Prepared resident input to full host RLE. CUDA event and outer host-clock recorded separately; setup, JIT, validation and diagnostic replay excluded from events.",
+  "device": "NVIDIA GeForce RTX 5090",
+  "cupy": "14.2.0",
+  "output_differences": 0,
+  "invalid_offsets": 0,
+  "rounds": [
+    {
+      "order": [
+        "selected",
+        "midpoint"
+      ],
+      "selected": {
+        "host_ms": 46.296400018036366,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 14.57583999633789,
+          "refine_ms": 28.040159225463867,
+          "output_gpu_pack_ms": 3.419167995452881,
+          "output_d2h_ms": 0.048608001321554184,
+          "output_total_ms": 3.46777606010437,
+          "total_ms": 46.08377456665039
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      },
+      "midpoint": {
+        "host_ms": 29.75990006234497,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 16.14806365966797,
+          "refine_ms": 9.847776412963867,
+          "output_gpu_pack_ms": 3.5399999618530273,
+          "output_d2h_ms": 0.06860800087451935,
+          "output_total_ms": 3.6086080074310303,
+          "total_ms": 29.604448318481445
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      }
+    },
+    {
+      "order": [
+        "midpoint",
+        "selected"
+      ],
+      "midpoint": {
+        "host_ms": 30.016500037163496,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 16.157024383544922,
+          "refine_ms": 10.13145637512207,
+          "output_gpu_pack_ms": 3.428352117538452,
+          "output_d2h_ms": 0.07391999661922455,
+          "output_total_ms": 3.502271890640259,
+          "total_ms": 29.790752410888672
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      },
+      "selected": {
+        "host_ms": 46.15229996852577,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 14.641183853149414,
+          "refine_ms": 27.815807342529297,
+          "output_gpu_pack_ms": 3.4280641078948975,
+          "output_d2h_ms": 0.07017599791288376,
+          "output_total_ms": 3.4982399940490723,
+          "total_ms": 45.955230712890625
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      }
+    },
+    {
+      "order": [
+        "selected",
+        "midpoint"
+      ],
+      "selected": {
+        "host_ms": 46.85040004551411,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.181471824645996,
+          "refine_ms": 27.542879104614258,
+          "output_gpu_pack_ms": 3.8529601097106934,
+          "output_d2h_ms": 0.0835840031504631,
+          "output_total_ms": 3.9365439414978027,
+          "total_ms": 46.66089630126953
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      },
+      "midpoint": {
+        "host_ms": 30.168799916282296,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 16.316640853881836,
+          "refine_ms": 9.853311538696289,
+          "output_gpu_pack_ms": 3.7055039405822754,
+          "output_d2h_ms": 0.0896959975361824,
+          "output_total_ms": 3.7952001094818115,
+          "total_ms": 29.965152740478516
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      }
+    },
+    {
+      "order": [
+        "midpoint",
+        "selected"
+      ],
+      "midpoint": {
+        "host_ms": 29.554200009442866,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.2457275390625,
+          "refine_ms": 10.426336288452148,
+          "output_gpu_pack_ms": 3.5814719200134277,
+          "output_d2h_ms": 0.05471999943256378,
+          "output_total_ms": 3.6361920833587646,
+          "total_ms": 29.308256149291992
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      },
+      "selected": {
+        "host_ms": 47.155399923212826,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.01699161529541,
+          "refine_ms": 28.157983779907227,
+          "output_gpu_pack_ms": 3.630496025085449,
+          "output_d2h_ms": 0.12038400024175644,
+          "output_total_ms": 3.750880002975464,
+          "total_ms": 46.92585754394531
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      }
+    },
+    {
+      "order": [
+        "selected",
+        "midpoint"
+      ],
+      "selected": {
+        "host_ms": 47.748199896886945,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 14.858528137207031,
+          "refine_ms": 29.018112182617188,
+          "output_gpu_pack_ms": 3.582943916320801,
+          "output_d2h_ms": 0.09212800115346909,
+          "output_total_ms": 3.675071954727173,
+          "total_ms": 47.55171203613281
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      },
+      "midpoint": {
+        "host_ms": 32.29180001653731,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 18.34307289123535,
+          "refine_ms": 9.436127662658691,
+          "output_gpu_pack_ms": 4.081696033477783,
+          "output_d2h_ms": 0.09001599997282028,
+          "output_total_ms": 4.1717119216918945,
+          "total_ms": 31.950912475585938
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      }
+    },
+    {
+      "order": [
+        "midpoint",
+        "selected"
+      ],
+      "midpoint": {
+        "host_ms": 31.063999980688095,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 17.327455520629883,
+          "refine_ms": 10.054335594177246,
+          "output_gpu_pack_ms": 3.434175968170166,
+          "output_d2h_ms": 0.055743999779224396,
+          "output_total_ms": 3.489919900894165,
+          "total_ms": 30.87171173095703
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      },
+      "selected": {
+        "host_ms": 47.7625000057742,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.51030445098877,
+          "refine_ms": 28.43187141418457,
+          "output_gpu_pack_ms": 3.567487955093384,
+          "output_d2h_ms": 0.05984000116586685,
+          "output_total_ms": 3.6273279190063477,
+          "total_ms": 47.56950378417969
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      }
+    },
+    {
+      "order": [
+        "selected",
+        "midpoint"
+      ],
+      "selected": {
+        "host_ms": 47.589599969796836,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.06332778930664,
+          "refine_ms": 28.86147117614746,
+          "output_gpu_pack_ms": 3.412992000579834,
+          "output_d2h_ms": 0.07209599763154984,
+          "output_total_ms": 3.4850881099700928,
+          "total_ms": 47.409889221191406
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      },
+      "midpoint": {
+        "host_ms": 33.14840001985431,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 19.626079559326172,
+          "refine_ms": 9.912320137023926,
+          "output_gpu_pack_ms": 3.337440013885498,
+          "output_d2h_ms": 0.08275199681520462,
+          "output_total_ms": 3.420192003250122,
+          "total_ms": 32.95859146118164
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      }
+    },
+    {
+      "order": [
+        "midpoint",
+        "selected"
+      ],
+      "midpoint": {
+        "host_ms": 32.10160008165985,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 18.43951988220215,
+          "refine_ms": 9.306143760681152,
+          "output_gpu_pack_ms": 3.9659199714660645,
+          "output_d2h_ms": 0.11023999750614166,
+          "output_total_ms": 4.076159954071045,
+          "total_ms": 31.821823120117188
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      },
+      "selected": {
+        "host_ms": 47.7240999462083,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.404031753540039,
+          "refine_ms": 28.610624313354492,
+          "output_gpu_pack_ms": 3.415679931640625,
+          "output_d2h_ms": 0.08188799768686295,
+          "output_total_ms": 3.497567892074585,
+          "total_ms": 47.51222229003906
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      }
+    },
+    {
+      "order": [
+        "selected",
+        "midpoint"
+      ],
+      "selected": {
+        "host_ms": 57.94980004429817,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 14.955391883850098,
+          "refine_ms": 39.05023956298828,
+          "output_gpu_pack_ms": 3.6024320125579834,
+          "output_d2h_ms": 0.11580800265073776,
+          "output_total_ms": 3.7182400226593018,
+          "total_ms": 57.723873138427734
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      },
+      "midpoint": {
+        "host_ms": 32.406299957074225,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 17.256927490234375,
+          "refine_ms": 10.508288383483887,
+          "output_gpu_pack_ms": 4.104191780090332,
+          "output_d2h_ms": 0.2526080012321472,
+          "output_total_ms": 4.356800079345703,
+          "total_ms": 32.12201690673828
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      }
+    },
+    {
+      "order": [
+        "midpoint",
+        "selected"
+      ],
+      "midpoint": {
+        "host_ms": 30.64699994865805,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 16.894304275512695,
+          "refine_ms": 9.689760208129883,
+          "output_gpu_pack_ms": 3.7150719165802,
+          "output_d2h_ms": 0.09408000111579895,
+          "output_total_ms": 3.8091518878936768,
+          "total_ms": 30.39321517944336
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 441390345
+      },
+      "selected": {
+        "host_ms": 48.16230002325028,
+        "stages_ms": {
+          "prep_ms": 0.0,
+          "bound_ms": 15.349663734436035,
+          "refine_ms": 28.492416381835938,
+          "output_gpu_pack_ms": 3.9919679164886475,
+          "output_d2h_ms": 0.0846719965338707,
+          "output_total_ms": 4.0766401290893555,
+          "total_ms": 47.91872024536133
+        },
+        "level_counts": [
+          281,
+          281,
+          267
+        ],
+        "leaf_width": 16,
+        "max_leaf_queries": 4272,
+        "all_kernel_frame_counter": 95036517
+      }
+    }
+  ],
+  "work": {
+    "selected": {
+      "leaf_cells": 267,
+      "leaf_queries": 4272,
+      "leaf_frame_visits": 15218244,
+      "level_counts": [
+        281,
+        281,
+        267
+      ]
+    },
+    "midpoint": {
+      "leaf_cells": 267,
+      "leaf_queries": 4272,
+      "leaf_frame_visits": 15218244,
+      "level_counts": [
+        281,
+        281,
+        267
+      ]
+    }
+  },
+  "summary": {
+    "event_ms": {
+      "selected": 47.461055755615234,
+      "midpoint": 30.632463455200195
+    },
+    "host_ms": {
+      "selected": 47.65684995800257,
+      "midpoint": 30.855499964673072
+    },
+    "selected_over_midpoint": 1.5493711703933561,
+    "paired_selected_over_midpoint": 1.5496254397177984,
+    "paired_range": [
+      1.4384683058142937,
+      1.7970189513946404
+    ],
+    "paired_midpoint_over_selected": 0.6453304943939675,
+    "midpoint_wins": 10,
+    "selected_wins": 0
+  }
+}

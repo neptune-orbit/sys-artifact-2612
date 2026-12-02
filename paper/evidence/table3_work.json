@@ -1,0 +1,66 @@
+{
+  "widths": [
+    1024,
+    256,
+    64
+  ],
+  "probe_frame_visits": {
+    "box": [
+      113219302,
+      132692503,
+      268699359
+    ],
+    "four_corner": [
+      114069418,
+      80424601,
+      136103507
+    ],
+    "two_candidate": [
+      114069418,
+      80424601,
+      136103507
+    ],
+    "endpoints": [
+      115992790,
+      51380191,
+      75069630
+    ]
+  },
+  "unresolved_set_intersections": {
+    "four_corner_vs_two_candidate": [
+      {
+        "first_only": 0,
+        "both": 25234,
+        "second_only": 0
+      },
+      {
+        "first_only": 0,
+        "both": 44309,
+        "second_only": 0
+      },
+      {
+        "first_only": 0,
+        "both": 58654,
+        "second_only": 0
+      }
+    ],
+    "two_candidate_vs_endpoints": [
+      {
+        "first_only": 3023,
+        "both": 22211,
+        "second_only": 0
+      },
+      {
+        "first_only": 8955,
+        "both": 35354,
+        "second_only": 11
+      },
+      {
+        "first_only": 15325,
+        "both": 43329,
+        "second_only": 141
+      }
+    ]
+  },
+  "complete_map_differences": 0
+}

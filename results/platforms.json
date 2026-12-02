@@ -1,0 +1,165 @@
+{
+  "grid_sweep": {
+    "measurement_file": "results/ewma_subnets.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    }
+  },
+  "cpu_rows": {
+    "measurement_file": "results/host_and_external.json",
+    "gpu": {},
+    "software": {},
+    "platform": "Windows-11-10.0.26100-SP0"
+  },
+  "external": {
+    "measurement_file": "results/host_and_external.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    },
+    "backend_versions": {
+      "torch_version": "2.14.1+cu132",
+      "jax_version": "0.8.1",
+      "numba_version": "0.68.0"
+    }
+  },
+  "score_floors": {
+    "measurement_file": "results/zscore_subnets.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    }
+  },
+  "single_score": {
+    "measurement_file": "results/zscore_single_stream.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    }
+  },
+  "mawi_delivery": {
+    "measurement_file": "results/output_and_splits.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    }
+  },
+  "capacity_rtx": {
+    "measurement_file": "results/crossover.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    }
+  },
+  "capacity_a100": {
+    "measurement_file": "results/crossover.json",
+    "gpu": {
+      "name": "NVIDIA A100-SXM4-40GB",
+      "memory_total_mib": 40960,
+      "sm_count": 108,
+      "compute_capability": "8.0",
+      "driver_version": "580.82.07",
+      "cuda_runtime_version": 13000
+    },
+    "software": {
+      "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python_version": "3.13.16",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    }
+  },
+  "metricsql": {
+    "measurement_file": "results/host_and_external.json",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "memory_total_mib": 32607,
+      "sm_count": 170,
+      "compute_capability": "12.0",
+      "driver_version": "621.14",
+      "cuda_runtime_version": 13020
+    },
+    "software": {
+      "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+      "python_version": "3.11.17",
+      "numpy_version": "2.4.6",
+      "g++_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+    },
+    "version": "v1.157.0",
+    "server_limits": {
+      "memory_allowedBytes": "4GB",
+      "search_maxConcurrentRequests": 4,
+      "search_maxMemoryPerQuery": "1GB",
+      "direct_metricsql_threads": 4
+    }
+  },
+  "matched": {
+    "device": "NVIDIA GeForce RTX 5090",
+    "cupy": "14.2.0",
+    "driver_api": 13050,
+    "runtime_api": 12090,
+    "host": "Windows",
+    "workspace_bytes": 732716756,
+    "reference": "paper/evidence/table3_measurements.json"
+  }
+}

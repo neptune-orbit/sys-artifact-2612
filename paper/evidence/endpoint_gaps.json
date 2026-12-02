@@ -1,0 +1,538 @@
+{
+  "configuration": {
+    "B": 466,
+    "T": 4096,
+    "N": 65536,
+    "K": 4,
+    "stride": 1024,
+    "fanout": 4,
+    "leaf_width": 64
+  },
+  "gains_checked_per_stream": 1025,
+  "endpoint_frame_comparisons_per_unit": 1910600,
+  "quantiles": [
+    0.5,
+    0.9,
+    0.99,
+    0.999
+  ],
+  "peak_bytes_per_stream": {
+    "min": 13418.0,
+    "p01": 15590.7,
+    "p50": 5153174735.0,
+    "p99": 190140861896.8501,
+    "max": 1203842344183.0
+  },
+  "units": {
+    "bytes": {
+      "divisor": 1,
+      "endpoint_frame_mismatches_against_archived_bytes": 0,
+      "unresolved_cell_symmetric_difference_from_bytes_by_level": [
+        0,
+        0,
+        0
+      ],
+      "required_leaf_queries": 2782080,
+      "real_margin_in_bytes_relative_to_byte_formula": {
+        "min": 1.0,
+        "p01": 1.0,
+        "p50": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "streams_with_margin_factor_above_two": 0,
+      "levels": [
+        {
+          "width": 1024,
+          "tested_cells": 119296,
+          "new_scalar_probes": 30290,
+          "scalar_probe_frame_visits": 115992790,
+          "resolved": 97085,
+          "unresolved": 22211,
+          "equal_endpoint_frames": 97085,
+          "finite_common_frame": 45652,
+          "maximum_strictly_after_common_hit": 38679,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 1815.0529960133722,
+            "p01": 8716277.906239247,
+            "p50": 139172430978.51477,
+            "p99": 6059710500484.567,
+            "max": 18448307631798.35
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 2.5901813874877733e-10,
+            "p01": 1.1188058350987643e-09,
+            "p50": 0.0009445587304254099,
+            "p99": 0.1554765619075435,
+            "max": 4.379552935221
+          },
+          "by_threshold": [
+            {
+              "tested": 29824,
+              "equal": 18086,
+              "resolved": 18086
+            },
+            {
+              "tested": 29824,
+              "equal": 22559,
+              "resolved": 22559
+            },
+            {
+              "tested": 29824,
+              "equal": 27359,
+              "resolved": 27359
+            },
+            {
+              "tested": 29824,
+              "equal": 29081,
+              "resolved": 29081
+            }
+          ]
+        },
+        {
+          "width": 256,
+          "tested_cells": 88844,
+          "new_scalar_probes": 66633,
+          "scalar_probe_frame_visits": 51380191,
+          "resolved": 53479,
+          "unresolved": 35365,
+          "equal_endpoint_frames": 53479,
+          "finite_common_frame": 51554,
+          "maximum_strictly_after_common_hit": 45278,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 85.79058018509062,
+            "p01": 514241.042816731,
+            "p50": 1253364878.661641,
+            "p99": 533685819129.8975,
+            "max": 2466876448609.092
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 2.5237023626754726e-10,
+            "p01": 9.684287349779085e-10,
+            "p50": 0.0008324354845173158,
+            "p99": 0.19580009213481656,
+            "max": 4.379552935221
+          },
+          "by_threshold": [
+            {
+              "tested": 46952,
+              "equal": 25290,
+              "resolved": 25290
+            },
+            {
+              "tested": 29060,
+              "equal": 18833,
+              "resolved": 18833
+            },
+            {
+              "tested": 9860,
+              "equal": 7153,
+              "resolved": 7153
+            },
+            {
+              "tested": 2972,
+              "equal": 2203,
+              "resolved": 2203
+            }
+          ]
+        },
+        {
+          "width": 64,
+          "tested_cells": 141460,
+          "new_scalar_probes": 106095,
+          "scalar_probe_frame_visits": 75069630,
+          "resolved": 97990,
+          "unresolved": 43470,
+          "equal_endpoint_frames": 97990,
+          "finite_common_frame": 96091,
+          "maximum_strictly_after_common_hit": 85913,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 16.06868529583163,
+            "p01": 94931.52594219858,
+            "p50": 134880393.46044198,
+            "p99": 99583436478.81346,
+            "max": 657314138650.3461
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 2.5836067466450985e-10,
+            "p01": 1.3590844739634476e-09,
+            "p50": 0.001157294726776825,
+            "p99": 0.3111726052789993,
+            "max": 4.356849792530155
+          },
+          "by_threshold": [
+            {
+              "tested": 86648,
+              "equal": 58396,
+              "resolved": 58396
+            },
+            {
+              "tested": 40908,
+              "equal": 29234,
+              "resolved": 29234
+            },
+            {
+              "tested": 10828,
+              "equal": 8061,
+              "resolved": 8061
+            },
+            {
+              "tested": 3076,
+              "equal": 2299,
+              "resolved": 2299
+            }
+          ]
+        }
+      ]
+    },
+    "KiB": {
+      "divisor": 1024,
+      "endpoint_frame_mismatches_against_archived_bytes": 0,
+      "unresolved_cell_symmetric_difference_from_bytes_by_level": [
+        0,
+        0,
+        0
+      ],
+      "required_leaf_queries": 2782080,
+      "real_margin_in_bytes_relative_to_byte_formula": {
+        "min": 1.0000000008497791,
+        "p01": 1.0000000053810048,
+        "p50": 1.0000001985184395,
+        "p99": 1.0656147623875019,
+        "max": 1.0762351889112451
+      },
+      "streams_with_margin_factor_above_two": 0,
+      "levels": [
+        {
+          "width": 1024,
+          "tested_cells": 119296,
+          "new_scalar_probes": 30290,
+          "scalar_probe_frame_visits": 115992790,
+          "resolved": 97085,
+          "unresolved": 22211,
+          "equal_endpoint_frames": 97085,
+          "finite_common_frame": 45652,
+          "maximum_strictly_after_common_hit": 38679,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 1815.0527763607924,
+            "p01": 8716277.068843456,
+            "p50": 138696381372.56076,
+            "p99": 6042316388677.506,
+            "max": 18382353354076.305
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 2.7223089403098585e-13,
+            "p01": 1.1268927496120564e-12,
+            "p50": 9.224208891339964e-07,
+            "p99": 0.00015183258170064576,
+            "max": 0.0042769071669361836
+          },
+          "by_threshold": [
+            {
+              "tested": 29824,
+              "equal": 18086,
+              "resolved": 18086
+            },
+            {
+              "tested": 29824,
+              "equal": 22559,
+              "resolved": 22559
+            },
+            {
+              "tested": 29824,
+              "equal": 27359,
+              "resolved": 27359
+            },
+            {
+              "tested": 29824,
+              "equal": 29081,
+              "resolved": 29081
+            }
+          ]
+        },
+        {
+          "width": 256,
+          "tested_cells": 88844,
+          "new_scalar_probes": 66633,
+          "scalar_probe_frame_visits": 51380191,
+          "resolved": 53479,
+          "unresolved": 35365,
+          "equal_endpoint_frames": 53479,
+          "finite_common_frame": 51554,
+          "maximum_strictly_after_common_hit": 45278,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 85.79054468199071,
+            "p01": 514240.937831309,
+            "p50": 1246660784.9044394,
+            "p99": 533224616396.061,
+            "max": 2466876290270.918
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 2.6457285563274235e-13,
+            "p01": 9.801554761869508e-13,
+            "p50": 8.12925300153164e-07,
+            "p99": 0.00019121102840650845,
+            "max": 0.0042769071669361836
+          },
+          "by_threshold": [
+            {
+              "tested": 46952,
+              "equal": 25290,
+              "resolved": 25290
+            },
+            {
+              "tested": 29060,
+              "equal": 18833,
+              "resolved": 18833
+            },
+            {
+              "tested": 9860,
+              "equal": 7153,
+              "resolved": 7153
+            },
+            {
+              "tested": 2972,
+              "equal": 2203,
+              "resolved": 2203
+            }
+          ]
+        },
+        {
+          "width": 64,
+          "tested_cells": 141460,
+          "new_scalar_probes": 106095,
+          "scalar_probe_frame_visits": 75069630,
+          "resolved": 97990,
+          "unresolved": 43470,
+          "equal_endpoint_frames": 97990,
+          "finite_common_frame": 96091,
+          "maximum_strictly_after_common_hit": 85913,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 16.068684462956636,
+            "p01": 94931.4094712647,
+            "p50": 133809626.53379352,
+            "p99": 99211271449.9915,
+            "max": 657314089676.6466
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 2.7061220281834576e-13,
+            "p01": 1.3661877414171507e-12,
+            "p50": 1.1301706922201373e-06,
+            "p99": 0.0003038794990638385,
+            "max": 0.004254736129133315
+          },
+          "by_threshold": [
+            {
+              "tested": 86648,
+              "equal": 58396,
+              "resolved": 58396
+            },
+            {
+              "tested": 40908,
+              "equal": 29234,
+              "resolved": 29234
+            },
+            {
+              "tested": 10828,
+              "equal": 8061,
+              "resolved": 8061
+            },
+            {
+              "tested": 3076,
+              "equal": 2299,
+              "resolved": 2299
+            }
+          ]
+        }
+      ]
+    },
+    "MiB": {
+      "divisor": 1048576,
+      "endpoint_frame_mismatches_against_archived_bytes": 0,
+      "unresolved_cell_symmetric_difference_from_bytes_by_level": [
+        0,
+        0,
+        0
+      ],
+      "required_leaf_queries": 2782080,
+      "real_margin_in_bytes_relative_to_byte_formula": {
+        "min": 1.000000871023523,
+        "p01": 1.0000055155298524,
+        "p50": 1.0002034814002911,
+        "p99": 68.2551314471894,
+        "max": 79.14106863402638
+      },
+      "streams_with_margin_factor_above_two": 74,
+      "levels": [
+        {
+          "width": 1024,
+          "tested_cells": 119296,
+          "new_scalar_probes": 30290,
+          "scalar_probe_frame_visits": 115992790,
+          "resolved": 97085,
+          "unresolved": 22211,
+          "equal_endpoint_frames": 97085,
+          "finite_common_frame": 45652,
+          "maximum_strictly_after_common_hit": 38679,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 1814.827880015964,
+            "p01": 7197131.93585091,
+            "p50": 86257072030.3942,
+            "p99": 5916000740653.246,
+            "max": 14080278042374.56
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 1.9549343391585114e-14,
+            "p01": 2.9659632521234965e-14,
+            "p50": 9.009792070942427e-10,
+            "p99": 1.482757183773447e-07,
+            "max": 4.17667078963721e-06
+          },
+          "by_threshold": [
+            {
+              "tested": 29824,
+              "equal": 18086,
+              "resolved": 18086
+            },
+            {
+              "tested": 29824,
+              "equal": 22559,
+              "resolved": 22559
+            },
+            {
+              "tested": 29824,
+              "equal": 27359,
+              "resolved": 27359
+            },
+            {
+              "tested": 29824,
+              "equal": 29081,
+              "resolved": 29081
+            }
+          ]
+        },
+        {
+          "width": 256,
+          "tested_cells": 88844,
+          "new_scalar_probes": 66633,
+          "scalar_probe_frame_visits": 51380191,
+          "resolved": 53479,
+          "unresolved": 35365,
+          "equal_endpoint_frames": 53479,
+          "finite_common_frame": 51554,
+          "maximum_strictly_after_common_hit": 45278,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 20.264408663298358,
+            "p01": 281031.8894527584,
+            "p50": 644925059.2050675,
+            "p99": 496449516596.41583,
+            "max": 2466714162647.1177
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 1.837591870704459e-14,
+            "p01": 2.6257292765275338e-14,
+            "p50": 7.939597026285913e-10,
+            "p99": 1.8673045102987165e-07,
+            "max": 4.17667078963721e-06
+          },
+          "by_threshold": [
+            {
+              "tested": 46952,
+              "equal": 25290,
+              "resolved": 25290
+            },
+            {
+              "tested": 29060,
+              "equal": 18833,
+              "resolved": 18833
+            },
+            {
+              "tested": 9860,
+              "equal": 7153,
+              "resolved": 7153
+            },
+            {
+              "tested": 2972,
+              "equal": 2203,
+              "resolved": 2203
+            }
+          ]
+        },
+        {
+          "width": 64,
+          "tested_cells": 141460,
+          "new_scalar_probes": 106095,
+          "scalar_probe_frame_visits": 75069630,
+          "resolved": 97990,
+          "unresolved": 43470,
+          "equal_endpoint_frames": 97990,
+          "finite_common_frame": 96091,
+          "maximum_strictly_after_common_hit": 85913,
+          "equal_frames_zero_gap": 0,
+          "equal_frames_positive_gap_at_most_margin": 0,
+          "changed_by_using_maximum_through_common_frame": 0,
+          "gap_over_full_margin_on_equal_frames": {
+            "min": 16.067831644271553,
+            "p01": 58575.82645462136,
+            "p50": 67868405.05227953,
+            "p99": 87297222974.71887,
+            "max": 657263944438.0258
+          },
+          "full_margin_on_equal_frames_in_input_units": {
+            "min": 1.8117741346877348e-14,
+            "p01": 3.1455858923251805e-14,
+            "p50": 1.103827428710008e-09,
+            "p99": 2.967590443702904e-07,
+            "max": 4.155019366692363e-06
+          },
+          "by_threshold": [
+            {
+              "tested": 86648,
+              "equal": 58396,
+              "resolved": 58396
+            },
+            {
+              "tested": 40908,
+              "equal": 29234,
+              "resolved": 29234
+            },
+            {
+              "tested": 10828,
+              "equal": 8061,
+              "resolved": 8061
+            },
+            {
+              "tested": 3076,
+              "equal": 2299,
+              "resolved": 2299
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

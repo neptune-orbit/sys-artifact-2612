@@ -1,0 +1,24 @@
+# Virtual environments & caches
+.venv/
+.cupy_cache/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+build/
+*.so
+*.dll
+*.pyd
+*.o
+
+# Large generated binary caches (canonical grids & reference .npz are regenerated locally)
+references/
+*.npy
+*.npz
+!data/*.npy
+!data/*.npz
+!paper/figure_source/hourly_bytes_rle.npz
+!paper/evidence/may_replay_runs.npz
+
+# Keep verified reference results and telemetry samples tracked in results/
+!results/**

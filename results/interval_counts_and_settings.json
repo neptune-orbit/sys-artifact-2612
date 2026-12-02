@@ -1,0 +1,123 @@
+{
+  "record_type": "Separate 256-gain early-stopping and endpoint timings quoted in Section 5.3",
+  "configs": {
+    "N256_M0_4_wleaf4": {
+      "N": 256,
+      "M_0": 4,
+      "stride": 64,
+      "w_leaf": 4,
+      "fanout": 4,
+      "total_queries_BNK": 477184,
+      "ref_total_runs_Q": 37190,
+      "methods": {
+        "A_rle": {
+          "timing": {
+            "n_reps": 5,
+            "median_ms": 5.446,
+            "mad_ms": 0.284,
+            "reps_ms": [
+              5.446,
+              41.765,
+              5.976,
+              5.162,
+              5.35
+            ],
+            "median_run_stages_ms": {
+              "prep_ms": 0.001,
+              "bound_ms": 0.002,
+              "refine_ms": 4.708,
+              "output_gpu_pack_ms": 0.537,
+              "output_d2h_ms": 0.198,
+              "output_total_ms": 0.735,
+              "total_ms": 5.446
+            }
+          },
+          "diffs_vs_seq_fma_ref": 0,
+          "total_runs_Q": 37190,
+          "work_stats": {
+            "coarse_level": null,
+            "refine_levels": [],
+            "leaf_level": {
+              "leaf_width": 1,
+              "leaf_cells": 119296,
+              "leaf_query_evaluations": 477184,
+              "frame_steps": 458106584
+            },
+            "recurrence_frame_steps": {
+              "interval_check_frame_steps": 0,
+              "leaf_frame_steps": 458106584,
+              "total_frame_steps": 458106584,
+              "fma_updates_per_interval_frame_step": 0,
+              "fma_updates_per_leaf_frame_step": 1
+            }
+          }
+        },
+        "C_rle": {
+          "timing": {
+            "n_reps": 5,
+            "median_ms": 5.718,
+            "mad_ms": 0.073,
+            "reps_ms": [
+              5.544,
+              5.762,
+              5.791,
+              5.718,
+              5.577
+            ],
+            "median_run_stages_ms": {
+              "prep_ms": 0.0,
+              "bound_ms": 0.902,
+              "refine_ms": 4.123,
+              "output_gpu_pack_ms": 0.506,
+              "output_d2h_ms": 0.187,
+              "output_total_ms": 0.693,
+              "total_ms": 5.718
+            }
+          },
+          "diffs_vs_seq_fma_ref": 0,
+          "total_runs_Q": 37190,
+          "work_stats": {
+            "coarse_level": {
+              "interval_width": 64,
+              "total_intervals": 7456,
+              "resolved_intervals": 2981,
+              "unresolved_intervals": 4475,
+              "frame_steps": 8369840
+            },
+            "refine_levels": [
+              {
+                "level": 1,
+                "interval_width": 16,
+                "total_intervals": 17900,
+                "resolved_intervals": 6706,
+                "unresolved_intervals": 11194,
+                "frame_steps": 15730166
+              },
+              {
+                "level": 2,
+                "interval_width": 4,
+                "total_intervals": 44776,
+                "resolved_intervals": 22550,
+                "unresolved_intervals": 22226,
+                "frame_steps": 29607258
+              }
+            ],
+            "leaf_level": {
+              "leaf_width": 4,
+              "leaf_cells": 22226,
+              "leaf_query_evaluations": 88904,
+              "frame_steps": 70538723
+            },
+            "recurrence_frame_steps": {
+              "interval_check_frame_steps": 53707264,
+              "leaf_frame_steps": 70538723,
+              "total_frame_steps": 124245987,
+              "fma_updates_per_interval_frame_step": 1,
+              "fma_updates_per_leaf_frame_step": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

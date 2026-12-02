@@ -1,0 +1,874 @@
+{
+  "RTX 5090": {
+    "source": "mawi",
+    "T": 9000,
+    "caps": [
+      {
+        "sm_equiv_cap": 16,
+        "block_cap_128t": 64,
+        "thread_capacity": 8192,
+        "crossover_M_interp": 7952.6,
+        "crossover_ratio_M_over_threads": 0.971,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 2.665,
+            "tp32_ms": 0.091,
+            "tp32_speedup_over_serial": 29.131,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 2.658,
+            "tp32_ms": 0.087,
+            "tp32_speedup_over_serial": 30.69,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 2.638,
+            "tp32_ms": 0.088,
+            "tp32_speedup_over_serial": 29.966,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 2.64,
+            "tp32_ms": 0.17,
+            "tp32_speedup_over_serial": 15.545,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 2.541,
+            "tp32_ms": 0.332,
+            "tp32_speedup_over_serial": 7.654,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 2.562,
+            "tp32_ms": 0.658,
+            "tp32_speedup_over_serial": 3.896,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 2.648,
+            "tp32_ms": 1.309,
+            "tp32_speedup_over_serial": 2.023,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 2.771,
+            "tp32_ms": 2.858,
+            "tp32_speedup_over_serial": 0.969,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 5.47,
+            "tp32_ms": 5.947,
+            "tp32_speedup_over_serial": 0.92,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 10.624,
+            "tp32_ms": 11.902,
+            "tp32_speedup_over_serial": 0.893,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 20.517,
+            "tp32_ms": 24.567,
+            "tp32_speedup_over_serial": 0.835,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 32,
+        "block_cap_128t": 128,
+        "thread_capacity": 16384,
+        "crossover_M_interp": 14499.9,
+        "crossover_ratio_M_over_threads": 0.885,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 2.545,
+            "tp32_ms": 0.109,
+            "tp32_speedup_over_serial": 23.363,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 2.712,
+            "tp32_ms": 0.086,
+            "tp32_speedup_over_serial": 31.362,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 2.627,
+            "tp32_ms": 0.088,
+            "tp32_speedup_over_serial": 29.925,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 2.636,
+            "tp32_ms": 0.097,
+            "tp32_speedup_over_serial": 27.104,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 2.711,
+            "tp32_ms": 0.17,
+            "tp32_speedup_over_serial": 15.915,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 2.654,
+            "tp32_ms": 0.341,
+            "tp32_speedup_over_serial": 7.785,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 2.77,
+            "tp32_ms": 0.662,
+            "tp32_speedup_over_serial": 4.185,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 2.734,
+            "tp32_ms": 1.329,
+            "tp32_speedup_over_serial": 2.057,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 2.605,
+            "tp32_ms": 3.038,
+            "tp32_speedup_over_serial": 0.857,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 5.46,
+            "tp32_ms": 6.224,
+            "tp32_speedup_over_serial": 0.877,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 11.014,
+            "tp32_ms": 12.346,
+            "tp32_speedup_over_serial": 0.892,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 68,
+        "block_cap_128t": 272,
+        "thread_capacity": 34816,
+        "crossover_M_interp": 16097.9,
+        "crossover_ratio_M_over_threads": 0.462,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 2.465,
+            "tp32_ms": 0.09,
+            "tp32_speedup_over_serial": 27.455,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 2.533,
+            "tp32_ms": 0.106,
+            "tp32_speedup_over_serial": 23.971,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 2.641,
+            "tp32_ms": 0.095,
+            "tp32_speedup_over_serial": 27.851,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 2.65,
+            "tp32_ms": 0.098,
+            "tp32_speedup_over_serial": 27.016,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 2.66,
+            "tp32_ms": 0.15,
+            "tp32_speedup_over_serial": 17.755,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 2.704,
+            "tp32_ms": 0.278,
+            "tp32_speedup_over_serial": 9.74,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 2.681,
+            "tp32_ms": 0.544,
+            "tp32_speedup_over_serial": 4.925,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 2.666,
+            "tp32_ms": 1.01,
+            "tp32_speedup_over_serial": 2.64,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 2.534,
+            "tp32_ms": 2.599,
+            "tp32_speedup_over_serial": 0.975,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 3.595,
+            "tp32_ms": 4.487,
+            "tp32_speedup_over_serial": 0.801,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 7.033,
+            "tp32_ms": 9.389,
+            "tp32_speedup_over_serial": 0.749,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 108,
+        "block_cap_128t": 432,
+        "thread_capacity": 55296,
+        "crossover_M_interp": 25761.1,
+        "crossover_ratio_M_over_threads": 0.466,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 2.572,
+            "tp32_ms": 0.092,
+            "tp32_speedup_over_serial": 27.903,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 2.539,
+            "tp32_ms": 0.088,
+            "tp32_speedup_over_serial": 28.967,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 2.638,
+            "tp32_ms": 0.093,
+            "tp32_speedup_over_serial": 28.433,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 2.65,
+            "tp32_ms": 0.096,
+            "tp32_speedup_over_serial": 27.72,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 2.674,
+            "tp32_ms": 0.145,
+            "tp32_speedup_over_serial": 18.443,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 2.696,
+            "tp32_ms": 0.287,
+            "tp32_speedup_over_serial": 9.392,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 2.668,
+            "tp32_ms": 0.483,
+            "tp32_speedup_over_serial": 5.518,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 2.551,
+            "tp32_ms": 0.928,
+            "tp32_speedup_over_serial": 2.749,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 2.713,
+            "tp32_ms": 1.907,
+            "tp32_speedup_over_serial": 1.423,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 3.513,
+            "tp32_ms": 4.236,
+            "tp32_speedup_over_serial": 0.829,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 7.106,
+            "tp32_ms": 8.773,
+            "tp32_speedup_over_serial": 0.81,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 170,
+        "block_cap_128t": 680,
+        "thread_capacity": 87040,
+        "crossover_M_interp": 30912.8,
+        "crossover_ratio_M_over_threads": 0.355,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 2.482,
+            "tp32_ms": 0.088,
+            "tp32_speedup_over_serial": 28.292,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 2.635,
+            "tp32_ms": 0.087,
+            "tp32_speedup_over_serial": 30.44,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 2.523,
+            "tp32_ms": 0.1,
+            "tp32_speedup_over_serial": 25.263,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 2.676,
+            "tp32_ms": 0.09,
+            "tp32_speedup_over_serial": 29.707,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 2.703,
+            "tp32_ms": 0.142,
+            "tp32_speedup_over_serial": 19.102,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 2.562,
+            "tp32_ms": 0.276,
+            "tp32_speedup_over_serial": 9.275,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 2.71,
+            "tp32_ms": 0.461,
+            "tp32_speedup_over_serial": 5.876,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 2.667,
+            "tp32_ms": 0.877,
+            "tp32_speedup_over_serial": 3.04,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 2.593,
+            "tp32_ms": 1.662,
+            "tp32_speedup_over_serial": 1.56,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 3.634,
+            "tp32_ms": 3.786,
+            "tp32_speedup_over_serial": 0.96,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 6.211,
+            "tp32_ms": 7.793,
+            "tp32_speedup_over_serial": 0.797,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "A100": {
+    "source": "mawi",
+    "T": 9000,
+    "caps": [
+      {
+        "sm_equiv_cap": 16,
+        "block_cap_128t": 64,
+        "thread_capacity": 8192,
+        "crossover_M_interp": 7652.7,
+        "crossover_ratio_M_over_threads": 0.934,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.116,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.116,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.116,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.119,
+            "tp32_speedup_over_serial": 11.957,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 1.443,
+            "tp32_ms": 0.215,
+            "tp32_speedup_over_serial": 6.71,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 1.46,
+            "tp32_ms": 0.411,
+            "tp32_speedup_over_serial": 3.556,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 1.462,
+            "tp32_ms": 0.797,
+            "tp32_speedup_over_serial": 1.835,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 1.463,
+            "tp32_ms": 1.564,
+            "tp32_speedup_over_serial": 0.936,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 2.592,
+            "tp32_ms": 3.104,
+            "tp32_speedup_over_serial": 0.835,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 4.851,
+            "tp32_ms": 6.189,
+            "tp32_speedup_over_serial": 0.784,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 8.873,
+            "tp32_ms": 12.348,
+            "tp32_speedup_over_serial": 0.719,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 32,
+        "block_cap_128t": 128,
+        "thread_capacity": 16384,
+        "crossover_M_interp": 13718.2,
+        "crossover_ratio_M_over_threads": 0.837,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.101,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.101,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.101,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.079,
+            "tp32_speedup_over_serial": 18.026,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 1.443,
+            "tp32_ms": 0.138,
+            "tp32_speedup_over_serial": 10.437,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 1.46,
+            "tp32_ms": 0.257,
+            "tp32_speedup_over_serial": 5.681,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 1.467,
+            "tp32_ms": 0.493,
+            "tp32_speedup_over_serial": 2.979,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 1.461,
+            "tp32_ms": 0.949,
+            "tp32_speedup_over_serial": 1.539,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 1.571,
+            "tp32_ms": 1.823,
+            "tp32_speedup_over_serial": 0.862,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 2.809,
+            "tp32_ms": 3.5,
+            "tp32_speedup_over_serial": 0.803,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 5.231,
+            "tp32_ms": 6.807,
+            "tp32_speedup_over_serial": 0.768,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 68,
+        "block_cap_128t": 272,
+        "thread_capacity": 34816,
+        "crossover_M_interp": 25309.2,
+        "crossover_ratio_M_over_threads": 0.727,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.07,
+            "tp32_speedup_over_serial": 20.412,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.07,
+            "tp32_speedup_over_serial": 20.412,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.07,
+            "tp32_speedup_over_serial": 20.397,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.079,
+            "tp32_speedup_over_serial": 18.026,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 1.442,
+            "tp32_ms": 0.091,
+            "tp32_speedup_over_serial": 15.82,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 1.459,
+            "tp32_ms": 0.163,
+            "tp32_speedup_over_serial": 8.962,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 1.459,
+            "tp32_ms": 0.288,
+            "tp32_speedup_over_serial": 5.071,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 1.46,
+            "tp32_ms": 0.553,
+            "tp32_speedup_over_serial": 2.641,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 1.57,
+            "tp32_ms": 1.058,
+            "tp32_speedup_over_serial": 1.484,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 1.591,
+            "tp32_ms": 2.012,
+            "tp32_speedup_over_serial": 0.791,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 2.875,
+            "tp32_ms": 3.899,
+            "tp32_speedup_over_serial": 0.737,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 108,
+        "block_cap_128t": 432,
+        "thread_capacity": 55296,
+        "crossover_M_interp": 35544.6,
+        "crossover_ratio_M_over_threads": 0.643,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.116,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.07,
+            "tp32_speedup_over_serial": 20.397,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.101,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.078,
+            "tp32_speedup_over_serial": 18.25,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 1.443,
+            "tp32_ms": 0.095,
+            "tp32_speedup_over_serial": 15.151,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 1.459,
+            "tp32_ms": 0.162,
+            "tp32_speedup_over_serial": 9.019,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 1.46,
+            "tp32_ms": 0.242,
+            "tp32_speedup_over_serial": 6.042,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 1.46,
+            "tp32_ms": 0.415,
+            "tp32_speedup_over_serial": 3.521,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 1.571,
+            "tp32_ms": 0.775,
+            "tp32_speedup_over_serial": 2.026,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 1.591,
+            "tp32_ms": 1.538,
+            "tp32_speedup_over_serial": 1.035,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 2.328,
+            "tp32_ms": 3.017,
+            "tp32_speedup_over_serial": 0.772,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      },
+      {
+        "sm_equiv_cap": 170,
+        "block_cap_128t": 680,
+        "thread_capacity": 87040,
+        "crossover_M_interp": 33340.0,
+        "crossover_ratio_M_over_threads": 0.383,
+        "points": [
+          {
+            "M": 64,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.101,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 128,
+            "serial_ms": 1.421,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.116,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 256,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.071,
+            "tp32_speedup_over_serial": 20.101,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 512,
+            "serial_ms": 1.42,
+            "tp32_ms": 0.077,
+            "tp32_speedup_over_serial": 18.493,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 1024,
+            "serial_ms": 1.442,
+            "tp32_ms": 0.09,
+            "tp32_speedup_over_serial": 16.0,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 2048,
+            "serial_ms": 1.459,
+            "tp32_ms": 0.127,
+            "tp32_speedup_over_serial": 11.492,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 4096,
+            "serial_ms": 1.459,
+            "tp32_ms": 0.236,
+            "tp32_speedup_over_serial": 6.196,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 8192,
+            "serial_ms": 1.46,
+            "tp32_ms": 0.445,
+            "tp32_speedup_over_serial": 3.278,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 16384,
+            "serial_ms": 1.57,
+            "tp32_ms": 0.827,
+            "tp32_speedup_over_serial": 1.897,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 32768,
+            "serial_ms": 1.591,
+            "tp32_ms": 1.57,
+            "tp32_speedup_over_serial": 1.014,
+            "tp_vs_seq_fma_diffs": 0
+          },
+          {
+            "M": 65536,
+            "serial_ms": 1.78,
+            "tp32_ms": 3.064,
+            "tp32_speedup_over_serial": 0.581,
+            "tp_vs_seq_fma_diffs": 0
+          }
+        ]
+      }
+    ]
+  }
+}
